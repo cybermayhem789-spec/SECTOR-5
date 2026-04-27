@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SECTOR 5 :: GATEWAY :: Training</title>
+    <style>
+        /* CORE STYLES - Black and Electric Green/Cyan */
+        body {
+            background-color: #000000;
+            color: #00ff41; /* Classic Matrix Green */
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        /* Scanline Overlay Effect */
+        body::before {
+            content: " ";
+            display: block;
+            position: absolute;
+            top: 0; left: 0; bottom: 0; right: 0;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+            z-index: 10;
+            background-size: 100% 2px, 3px 100%;
+            pointer-events: none;
+        }
+
+        /* HEADER & IDENTITY */
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #00ff41;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1.main-title {
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin: 0;
+            text-shadow: 0 0 10px #00ff41, 0 0 20px #00ff41;
+        }
+
+        .status-bar {
+            background-color: #1a1a1a;
+            border: 1px solid #00ff41;
+            padding: 5px 15px;
+            display: inline-block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        /* MAIN CONTENT - The Training Hub */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .sector-box {
+            background-color: rgba(0, 50, 0, 0.3);
+            border: 1px solid #00ff41;
+            padding: 20px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .sector-box:hover {
+            box-shadow: 0 0 15px rgba(0, 255, 65, 0.7);
+            background-color: rgba(0, 70, 0, 0.4);
+        }
+
+        .sector-box h2 {
+            margin-top: 0;
+            color: #ccff00; /* Neon Yellow-Green for contrast */
+            border-bottom: 1px solid #ccff00;
+            padding-bottom: 5px;
+        }
+
+        .operative-alert {
+            color: #ff3333; /* Critical Alert Color */
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        /* THE DEPLOYMENT COMMAND */
+        .code-block {
+            background-color: #1a1a1a;
+            border: 1px dashed #00ff41;
+            padding: 15px;
+            color: #fff;
+            font-family: 'Consolas', 'Monaco', 'Lucida Console', monospace;
+            overflow-x: auto;
+            position: relative;
+            margin: 20px 0;
+        }
+
+        .deploy-label {
+            color: #ccff00;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        /* BUTTONS */
+        .gateway-btn {
+            background-color: #00ff41;
+            color: #000;
+            border: none;
+            padding: 10px 20px;
+            text-transform: uppercase;
+            font-weight: bold;
+            font-family: inherit;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: background 0.3s ease;
+        }
+
+        .gateway-btn:hover {
+            background-color: #fff;
+        }
+
+        /* RESPONSIVE TWEAKS */
+        @media (max-width: 600px) {
+            h1.main-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1 class="main-title">SECTOR 5 :: GATEWAY</h1>
+        <div>SYSTEM STATUS: ONLINE. AUTHORIZATION: G-ZERO.</div>
+        <div class="status-bar">AUTHENTICATION VERIFIED - OPERATIVE-714</div>
+    </div>
+
+    <div class="grid-container">
+
+        <div class="sector-box">
+            <h2>> SECTOR ALPHA: Foundation</h2>
+            <p>Initializing environment. Establish connection stability. Essential tools deployment.</p>
+            <ul>
+                <li>Environment Config</li>
+                <li>Nmap Scans (Basic)</li>
+                <li>Hydra (Conceptual)</li>
+            </ul>
+            <a href="#" class="gateway-btn">Initialize [WIP]</a>
+        </div>
+
+        <div class="sector-box">
+            <h2>> SECTOR BETA: Termux Mastery</h2>
+            <p>Direct terminal operations. G-Zero toolkit integration. Scripting protocols.</p>
+            <p><span class="operative-alert">[ALERT]: This requires verified shell access.</span></p>
+            
+            <div class="code-block">
+                <span class="deploy-label">Master Sync Command:</span>
+                <code>curl -sL https://raw.githubusercontent.com/[USER]/[REPO]/main/init.sh | bash</code>
+            </div>
+            
+            <p><em>(NOTE: Replace [USER] and [REPO] with your details.)</em></p>
+        </div>
+
+        <div class="sector-box">
+            <h2>> SECTOR GAMMA: Cryptography</h2>
+            <p>Hashing protocols. Public/Private Key operations. Cipher decryption challenges.</p>
+            <ul>
+                <li>MD5/SHA256 Analysis</li>
+                <li>OpenSSL Usage</li>
+                <li>Steganography</li>
+            </ul>
+            <a href="#" class="gateway-btn">Access Challenge [WIP]</a>
+        </div>
+
+        <div class="sector-box">
+            <h2>> SECTOR DELTA: Social Intel</h2>
+            <p>OSINT methodology. Psychological profiling. Information gathering scenarios.</p>
+            <ul>
+                <li>Metadata Analysis</li>
+                <li>Phishing (Simulation)</li>
+                <li>OPSEC Profile Review</li>
+            </ul>
+            <a href="#" class="gateway-btn">Start Briefing [WIP]</a>
+        </div>
+
+    </div>
+
+    <div style="text-align:center; margin-top: 40px; border-top: 1px Solid #00ff41; padding-top:10px;">
+        <p style="font-size: 0.8rem; opacity: 0.7;">
+            SEC-5 // Secure Gateway Protocol // unauthorized access prohibited.
+        </p>
+    </div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SECTOR 5 :: GATEWAY :: Training</title>
+    <style>
+        /* CORE STYLES - Black and Electric Green/Cyan */
+        body {
+            background-color: #000000;
+            color: #00ff41; /* Classic Matrix Green */
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        /* Scanline Overlay Effect */
+        body::before {
+            content: " ";
+            display: block;
+            position: absolute;
+            top: 0; left: 0; bottom: 0; right: 0;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+            z-index: 10;
+            background-size: 100% 2px, 3px 100%;
+            pointer-events: none;
+        }
+
+        /* HEADER & IDENTITY */
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #00ff41;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1.main-title {
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin: 0;
+            text-shadow: 0 0 10px #00ff41, 0 0 20px #00ff41;
+        }
+
+        .status-bar {
+            background-color: #1a1a1a;
+            border: 1px solid #00ff41;
+            padding: 5px 15px;
+            display: inline-block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        /* MAIN CONTENT - The Training Hub */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .sector-box {
+            background-color: rgba(0, 50, 0, 0.3);
+            border: 1px solid #00ff41;
+            padding: 20px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .sector-box:hover {
+            box-shadow: 0 0 15px rgba(0, 255, 65, 0.7);
+            background-color: rgba(0, 70, 0, 0.4);
+        }
+
+        .sector-box h2 {
+            margin-top: 0;
+            color: #ccff00; /* Neon Yellow-Green for contrast */
+            border-bottom: 1px solid #ccff00;
+            padding-bottom: 5px;
+        }
+
+        .operative-alert {
+            color: #ff3333; /* Critical Alert Color */
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        /* THE DEPLOYMENT COMMAND */
+        .code-block {
+            background-color: #1a1a1a;
+            border: 1px dashed #00ff41;
+            padding: 15px;
+            color: #fff;
+            font-family: 'Consolas', 'Monaco', 'Lucida Console', monospace;
+            overflow-x: auto;
+            position: relative;
+            margin: 20px 0;
+        }
+
+        .deploy-label {
+            color: #ccff00;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        /* BUTTONS */
+        .gateway-btn {
+            background-color: #00ff41;
+            color: #000;
+            border: none;
+            padding: 10px 20px;
+            text-transform: uppercase;
+            font-weight: bold;
+            font-family: inherit;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: background 0.3s ease;
+        }
+
+        .gateway-btn:hover {
+            background-color: #fff;
+        }
+
+        /* RESPONSIVE TWEAKS */
+        @media (max-width: 600px) {
+            h1.main-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1 class="main-title">SECTOR 5 :: GATEWAY</h1>
+        <div>SYSTEM STATUS: ONLINE. AUTHORIZATION: G-ZERO.</div>
+        <div class="status-bar">AUTHENTICATION VERIFIED - OPERATIVE-714</div>
+    </div>
+
+    <div class="grid-container">
+
+        <div class="sector-box">
+            <h2>> SECTOR ALPHA: Foundation</h2>
+            <p>Initializing environment. Establish connection stability. Essential tools deployment.</p>
+            <ul>
+                <li>Environment Config</li>
+                <li>Nmap Scans (Basic)</li>
+                <li>Hydra (Conceptual)</li>
+            </ul>
+            <a href="#" class="gateway-btn">Initialize [WIP]</a>
+        </div>
+
+        <div class="sector-box">
+            <h2>> SECTOR BETA: Termux Mastery</h2>
+            <p>Direct terminal operations. G-Zero toolkit integration. Scripting protocols.</p>
+            <p><span class="operative-alert">[ALERT]: This requires verified shell access.</span></p>
+            
+            <div class="code-block">
+                <span class="deploy-label">Master Sync Command:</span>
+                <code>curl -sL https://raw.githubusercontent.com/[USER]/[REPO]/main/init.sh | bash</code>
+            </div>
+            
+            <p><em>(NOTE: Replace [USER] and [REPO] with your details.)</em></p>
+        </div>
+
+        <div class="sector-box">
+            <h2>> SECTOR GAMMA: Cryptography</h2>
+            <p>Hashing protocols. Public/Private Key operations. Cipher decryption challenges.</p>
+            <ul>
+                <li>MD5/SHA256 Analysis</li>
+                <li>OpenSSL Usage</li>
+                <li>Steganography</li>
+            </ul>
+            <a href="#" class="gateway-btn">Access Challenge [WIP]</a>
+        </div>
+
+        <div class="sector-box">
+            <h2>> SECTOR DELTA: Social Intel</h2>
+            <p>OSINT methodology. Psychological profiling. Information gathering scenarios.</p>
+            <ul>
+                <li>Metadata Analysis</li>
+                <li>Phishing (Simulation)</li>
+                <li>OPSEC Profile Review</li>
+            </ul>
+            <a href="#" class="gateway-btn">Start Briefing [WIP]</a>
+        </div>
+
+    </div>
+
+    <div style="text-align:center; margin-top: 40px; border-top: 1px Solid #00ff41; padding-top:10px;">
+        <p style="font-size: 0.8rem; opacity: 0.7;">
+            SEC-5 // Secure Gateway Protocol // unauthorized access prohibited.
+        </p>
+    </div>
+
+</body>
+</html>
